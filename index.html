@@ -1,1 +1,97 @@
+```html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>건설안전관리자 포털</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 네비게이션 -->
+    <nav class="bg-blue-900 text-white p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-xl font-bold">SafeManager Pro</h1>
+            <ul class="flex space-x-6">
+                <li><a href="#" onclick="showSection('home')" class="hover:text-blue-200">홈</a></li>
+                <li><a href="#" onclick="showSection('notice')" class="hover:text-blue-200">공지사항</a></li>
+                <li><a href="#" onclick="showSection('board')" class="hover:text-blue-200">게시판</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 메인 컨텐츠 -->
+    <main class="container mx-auto p-6">
+        
+        <!-- 홈 섹션 -->
+        <section id="home" class="section">
+            <div class="bg-white p-8 rounded-lg shadow-md">
+                <h2 class="text-2xl font-bold mb-4">현장 안전관리 대시보드</h2>
+                <p class="text-gray-600 mb-6">오늘의 현장 안전 상황을 확인하세요.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-blue-100 p-4 rounded border-l-4 border-blue-500">
+                        <p class="text-sm font-bold text-blue-800">당일 위험작업</p>
+                        <p class="text-2xl font-bold">3건</p>
+                    </div>
+                    <div class="bg-yellow-100 p-4 rounded border-l-4 border-yellow-500">
+                        <p class="text-sm font-bold text-yellow-800">미완료 안전교육</p>
+                        <p class="text-2xl font-bold">2명</p>
+                    </div>
+                    <div class="bg-red-100 p-4 rounded border-l-4 border-red-500">
+                        <p class="text-sm font-bold text-red-800">진행 중 아차사고</p>
+                        <p class="text-2xl font-bold">0건</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 공지사항 섹션 -->
+        <section id="notice" class="section hidden">
+            <div class="bg-white p-8 rounded-lg shadow-md">
+                <h2 class="text-2xl font-bold mb-4">안전 공지사항</h2>
+                <ul class="divide-y divide-gray-200">
+                    <li class="py-3">1. [필독] 여름철 폭염 대비 안전수칙 준수 안내</li>
+                    <li class="py-3">2. 7월 정기 안전보건교육 일정 공유</li>
+                    <li class="py-3">3. 현장 내 개인보호구 착용 점검 강화</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 게시판 섹션 -->
+        <section id="board" class="section hidden">
+            <div class="bg-white p-8 rounded-lg shadow-md">
+                <h2 class="text-2xl font-bold mb-4">현장 자유게시판</h2>
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="border-b">
+                            <th class="py-2">제목</th>
+                            <th class="py-2">작성자</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="py-2">위험요소 발견 제보합니다</td>
+                            <td class="py-2">김철수</td>
+                        </tr>
+                        <tr>
+                            <td class="py-2">안전장비 보급 관련 문의</td>
+                            <td class="py-2">이영희</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function showSection(id) {
+            document.querySelectorAll('.section').forEach(s => s.classList.add('hidden'));
+            document.getElementById(id).classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
+
+```
 
